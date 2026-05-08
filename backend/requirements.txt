@@ -1,0 +1,20 @@
+fastapi==0.110.3
+uvicorn[standard]==0.30.1
+websockets==12.0
+# faster-whisper==0.10.0  # installed with --no-deps
+# av==11.*  # installed separately via binary wheel
+torch==2.3.1
+torchaudio==2.3.1
+noisereduce==3.0.3
+pydub==0.25.1
+# pyannote.audio==3.1.1  # Commented - requires C++ build tools
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+alembic==1.13.1
+reportlab==4.2.2
+python-docx==1.1.0
+python-dotenv==1.0.1
+inflect==7.3.1
+dataclasses-json==0.6.7
